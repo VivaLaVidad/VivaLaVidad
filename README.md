@@ -8,11 +8,11 @@
 
 ### Featured Open-Source Projects
 
-- **[AegisForge](https://github.com/VivaLaVidad/AegisForge)** (`v1.2.0-verified` · **455 tests passed**)
+- **[AegisForge](https://github.com/VivaLaVidad/AegisForge)** ([![CI](https://github.com/VivaLaVidad/AegisForge/actions/workflows/ci.yml/badge.svg)](https://github.com/VivaLaVidad/AegisForge/actions/workflows/ci.yml) · `v1.2.0-verified` · **455 tests passed** · **[Live Interactive Web Console (`vivalavidad.github.io/AegisForge`)](https://vivalavidad.github.io/AegisForge/)**)
   - **定位**：UE 5.9 游戏 AI Agent 研发工具链、自动化评测平台与国风水墨卡牌肉鸽垂直切片（《聊斋志异·五行铸剑》）。
   - **核心亮点**：SQLite WAL 7 表事务状态机、双桶原子预算预留与物理证据对账、Git Worktree 沙盒隔离、10/10 越权红队拦截、UE 5.9 `MCP + PythonScriptPlugin + AssetRegistry` 实机 PIE 自动化、40 题 `GameBench`（严格 `pass^3 = 75.0%`）、400 局 CRN 成对数值平衡闭环、SSIM 视觉回归（12/12 检出）及 10 份真实故障复盘（`FC-001`~`FC-010`）。
 
-- **[OpsPilot](https://github.com/VivaLaVidad/OpsPilot)** (**328 unit tests passed**)
+- **[OpsPilot](https://github.com/VivaLaVidad/OpsPilot)** ([![CI](https://github.com/VivaLaVidad/OpsPilot/actions/workflows/ci.yml/badge.svg)](https://github.com/VivaLaVidad/OpsPilot/actions/workflows/ci.yml) · **328 unit tests passed**)
   - **定位**：企业级受控多智能体协同与标准化 MCP（HTTP JSON-RPC 2.0）服务后端。
   - **核心亮点**：FastAPI + LangGraph `Triage → Diagnostic → Action` 分权状态图、四态 `ToolExecutionLedger` 与 `Idempotency-Key` 调用前落盘、SQLAlchemy 2 `version_id` CAS 乐观锁与租约自愈、Fail-Closed 单事务对账恢复及 SOP 证据溯源。
 
