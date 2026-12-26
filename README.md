@@ -14,6 +14,10 @@
   - **定位**：UE 5.9 游戏 AI Agent 研发工具链、自动化评测平台与国风水墨卡牌肉鸽垂直切片（《聊斋志异·五行铸剑》）。
   - **核心亮点**：SQLite WAL 7 表事务状态机、双桶原子预算预留与物理证据对账、Git Worktree 沙盒隔离、10/10 越权红队拦截、UE 5.9 `MCP + PythonScriptPlugin + AssetRegistry` 实机 PIE 自动化、40 题 `GameBench`（严格 `pass^3 = 75.0%`）、400 局 CRN 成对数值平衡闭环、SSIM 视觉回归（12/12 检出）及 10 份真实故障复盘（`FC-001`~`FC-010`）。
 
+- **[tickdiff](https://github.com/VivaLaVidad/tickdiff)** ([![CI](https://github.com/VivaLaVidad/tickdiff/actions/workflows/ci.yml/badge.svg)](https://github.com/VivaLaVidad/tickdiff/actions/workflows/ci.yml) · `v0.1.0` · **C++20 / CMake · GCC + MSVC CI passed**)
+  - **定位**：零依赖 C++20 确定性游戏帧轨迹 Desync 二分定位器、IEEE-754 位级漂移分类器与 `ddmin` 最小复现序列缩减器（附带 stdio MCP Bridge）。
+  - **核心亮点**：两级累积 Merkle 前缀 `O(log N)` 二分定位（65,536 帧仅需 `<= 16` 次探针）、IEEE-754 位级漂移分类（精确捕获 `-0.0f`/`+0.0f` 符号翻转与 `NaN`，可配置 ULP 容差过滤 FMA 舍入误差）、Zeller `ddmin` 最小失败输入序列缩减，以及 `mcp/tickdiff_mcp.py`（stdio JSON-RPC 2.0 MCP 封装，单次诊断载荷压缩率 `>99.9%`）。
+
 - **[DualBrain-NPC](https://github.com/VivaLaVidad/DualBrain-NPC)** ([![CI & Live Pages Arena](https://github.com/VivaLaVidad/DualBrain-NPC/actions/workflows/ci_and_pages.yml/badge.svg)](https://github.com/VivaLaVidad/DualBrain-NPC/actions/workflows/ci_and_pages.yml) · `v1.0.0` · **18 tests passed** · **[Live Playable Web Arena (`vivalavidad.github.io/DualBrain-NPC`)](https://vivalavidad.github.io/DualBrain-NPC/)**)
   - **定位**：60FPS System-1 / System-2 双脑游戏 NPC 决策引擎（`生产端 AegisForge` · `玩法端 DualBrain-NPC` · `服务端 OpsPilot` 三端协同）。
   - **核心亮点**：`<0.2 ms` 纯血快脑 Utility/动作掩码/滞回防抖反射环、异步慢脑非阻塞战略规划（`1200ms+` 推理零掉帧）、5 规则 `WorldFactGuard` 反吃书防幻觉拦截、艾宾浩斯遗忘记忆流及零依赖实时 Web 战术竞技场。
