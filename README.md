@@ -18,9 +18,9 @@
   - **定位**：零依赖 C++20 确定性游戏帧轨迹 Desync 二分定位器、IEEE-754 位级漂移分类器与 `ddmin` 最小复现序列缩减器（附带 stdio MCP Bridge）。
   - **核心亮点**：两级累积 Merkle 前缀 `O(log N)` 二分定位（65,536 帧仅需 `<= 16` 次探针）、IEEE-754 位级漂移分类（精确捕获 `-0.0f`/`+0.0f` 符号翻转与 `NaN`，可配置 ULP 容差过滤 FMA 舍入误差）、Zeller `ddmin` 最小失败输入序列缩减，以及 `mcp/tickdiff_mcp.py`（stdio JSON-RPC 2.0 MCP 封装，单次诊断载荷压缩率 `>99.9%`）。
 
-- **[DualBrain-NPC](https://github.com/VivaLaVidad/DualBrain-NPC)** ([![CI & Live Pages Arena](https://github.com/VivaLaVidad/DualBrain-NPC/actions/workflows/ci_and_pages.yml/badge.svg)](https://github.com/VivaLaVidad/DualBrain-NPC/actions/workflows/ci_and_pages.yml) · `v1.0.0` · **18 tests passed** · **[Live Playable Web Arena (`vivalavidad.github.io/DualBrain-NPC`)](https://vivalavidad.github.io/DualBrain-NPC/)**)
+- **[DualBrain-NPC](https://github.com/VivaLaVidad/DualBrain-NPC)** ([![CI & Live Pages Arena](https://github.com/VivaLaVidad/DualBrain-NPC/actions/workflows/ci_and_pages.yml/badge.svg)](https://github.com/VivaLaVidad/DualBrain-NPC/actions/workflows/ci_and_pages.yml) · `v1.2.0` · **32 tests passed** · **[Live Playable Web Arena (`vivalavidad.github.io/DualBrain-NPC`)](https://vivalavidad.github.io/DualBrain-NPC/)**)
   - **定位**：60FPS System-1 / System-2 双脑游戏 NPC 决策引擎（`生产端 AegisForge` · `玩法端 DualBrain-NPC` · `服务端 OpsPilot` 三端协同）。
-  - **核心亮点**：`<0.2 ms` 纯血快脑 Utility/动作掩码/滞回防抖反射环、异步慢脑非阻塞战略规划（`1200ms+` 推理零掉帧）、5 规则 `WorldFactGuard` 反吃书防幻觉拦截、艾宾浩斯遗忘记忆流及零依赖实时 Web 战术竞技场。
+  - **核心亮点**：`<0.2 ms` 纯血快脑 Utility/动作掩码/滞回防抖反射环、零依赖 OpenAI/Qwen 异步 LLM 适配器（`<think>` 解析 + 3 次失败 15s 熔断）、5 规则 `WorldFactGuard` 反吃书防幻觉拦截、`SquadBlackboard` 多 NPC 小队掩体互斥与角色动态互换、艾宾浩斯遗忘记忆流及实时小队 Web 竞技场。
 
 - **[OpsPilot](https://github.com/VivaLaVidad/OpsPilot)** ([![CI](https://github.com/VivaLaVidad/OpsPilot/actions/workflows/ci.yml/badge.svg)](https://github.com/VivaLaVidad/OpsPilot/actions/workflows/ci.yml) · `v1.0.0` · **328 unit tests passed**)
   - **定位**：企业级受控多智能体协同与标准化 MCP（HTTP JSON-RPC 2.0）服务后端。
@@ -32,6 +32,6 @@
 
 - **Agent & Eval**: Python 3.12 · LangGraph · MCP (JSON-RPC 2.0) · Tool Calling · Agent Eval (`pass^3`) · Reflexion · AST/Rule Guardrails · OpenTelemetry
 - **Game Engine & AIGC Pipeline**: Unreal Engine 5.9 (`PythonScriptPlugin`, `AssetRegistry`, Unreal MCP) · Headless & PIE Automation · ComfyUI Idempotent Workflows · Zero-LLM Texture QA
-- **AI QA & Reliability**: Pytest (801 tests across flagship repos) · Paired CRN Monte Carlo Simulation · SSIM Visual Regression · Playwright · FastAPI · SQLAlchemy 2 · PostgreSQL / SQLite WAL
+- **AI QA & Reliability**: Pytest (815 tests across flagship repos) · Paired CRN Monte Carlo Simulation · SSIM Visual Regression · Playwright · FastAPI · SQLAlchemy 2 · PostgreSQL / SQLite WAL
 
 📫 **Contact**: `2977130755@qq.com`
